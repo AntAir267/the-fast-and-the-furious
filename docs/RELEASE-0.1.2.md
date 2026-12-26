@@ -59,6 +59,7 @@ Test programs did this on a Linux server without a real screen, except where Win
 ### Known limits
 
 - **A real SteamOS, its Gaming Mode and AMD Radeon cards are untested.** If it does not work for you there, please send me the newest file from the `logs` folder.
+- **On Linux, the setup stops if the path of the data folder contains an apostrophe, round brackets or `&`.** Choose a folder without them. The usual folder works unless your user name has such a character. The next version will fix this.
 - **I have not played it by hand.** One player reports that 0.1.0 runs well at 2× on a Core i7-12700K with a GeForce GTX 1080 Ti and slows down a little at 3×. Sound, films, controllers and a Mac still need someone to look and listen.
 - I have not driven races after the first one, and I have not tried multiplayer.
 - **Speed:** the race needs 60 pictures a second. On slow cores of an i5-13500 with an RTX 4000 SFF Ada it reached 73 at 1× and 61 at 2× with two cores, and 100 or more with four. 3× and 4× need a very strong graphics card. I have not measured weak ones. If the game is slow, choose 1× in the quick menu.

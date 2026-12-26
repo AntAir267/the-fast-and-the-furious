@@ -295,6 +295,28 @@ directory has the same shape as the real one.
 
 **Launcher profile.** See [LAUNCHER.md](LAUNCHER.md).
 
+**Release 0.1.2** (`bef8f68`, 26 December,
+[run 51951589802](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/51951589802)).
+The finished packages were tested with the real disc before they were
+published:
+
+- *Contents:* six checksums right; AppImage and tarball equal to the commit,
+  the runtime sources too, apart from line ends in one notice; the EXE in the
+  Easy Setup ZIP is the portable one.
+- *AppImage over a folder of 0.1.1* with a card, a changed key and a quick
+  save: the old build was replaced in 16 minutes on shared cores, no build
+  tools were fetched, and all three stayed the same byte for byte, also after
+  playing.
+- *In a window on the graphics card,* in that folder, pictures looked at: the
+  quick save of 0.1.0 loads with F8, race, nitrous and pause menu work, and
+  the saved profile loads up to the loading screen of Career Mode.
+- *The Windows EXE under Wine* recognises the disc and refuses two other games
+  and a file of zeros. The setup was not run there.
+
+Not part of it: a real SteamOS, AMD cards, a Mac, the setup on a real Windows
+PC, sound by ear and a real controller. Found afterwards: on Linux the setup
+stops in a data folder whose path has an apostrophe, round brackets or `&`.
+
 **Release 0.1.1** (`8d7ae65`, 26 December). The finished AppImage was tested
 on Linux with the real disc before it was published:
 

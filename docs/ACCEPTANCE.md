@@ -19,9 +19,10 @@ Checked items refer to runs described in STATUS.md.
 - [x] Setup from the package contents with the Windows tools under Wine
 - [x] Setup and launcher profile with the release 0.1.0 AppImage; first race won with a build of the same sources
 - [x] The same with the release 0.1.1 AppImage, also over a 0.1.0 folder with its saves; race and menus looked at in a window
+- [x] The same with the release 0.1.2 AppImage, over a 0.1.1 folder; its Windows EXE recognises the disc and refuses wrong files, under Wine
 - [x] Setup and start on Linux with only the programs of a SteamOS package list in reach; a real SteamOS is open
 - [ ] Setup on a real Windows PC and on macOS; setup with an original US disc
 - [x] Windows, Linux and macOS packages built and checked without game data
 - [ ] [Test by hand](HAND-TEST.md)
 - [x] The launcher profile's own commands, with every setting, on Linux
-- [ ] RecompLauncher score of at least 5 of 6 on a published version
+- [ ] All launcher features on the game's page at RecompLauncher. On 26 December 2026 it counted four and showed three of them; "Straight to Game" is missing until a version with `"opens": "game"` is published
