@@ -129,7 +129,15 @@ sources:
 - *Against 0.1.2,* the same presses from power-on with an empty card, software
   renderer: 49 pictures over 4,900 frames, 76 s of sound and the card with the
   new profile are identical. A time limit ended both runs before the race.
-- *Direct start:* see [LAUNCHER.md](LAUNCHER.md).
+- *Direct start:* see [LAUNCHER.md](LAUNCHER.md). RecompLauncher does not hide
+  the console of a game it starts, and the EXE is a console program. With
+  `--direct` and a console that nobody else uses, the EXE now lets go of it and
+  passes messages and exit code on; setup, double-click and terminal keep
+  theirs. The change comes from the Wangan Midnight port, where it was also
+  seen on Windows 11. Here both EXEs ran under Wine with a made-up game and a
+  starter without a console: the one of 0.1.2 had its console beside the game
+  in all 39 looks at the list of windows, the new one in none of 32. Its
+  console was there for about 0.2 seconds, long before the game.
 
 **Packages.** [Run 51638108911](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/51638108911)
 (24 December, `15ca9c9`) built the Windows, Linux and macOS packages, started
