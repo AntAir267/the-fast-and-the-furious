@@ -149,6 +149,12 @@ same checks passed on all three systems with `23a8cff` (26 December,
 **Sound.** The guest writes sound during the race (mean -16.3 dB, peak
 -0.8 dB over 47.5 s). Only levels were measured. Nobody has listened to it.
 
+**Picture format.** The game has no 16:9 option of its own, so there is
+nothing for the window to follow. Seen in its Options menu: sound, volumes,
+controller, screen adjust (position only), HUD (digital, analog, cyber,
+AVG-VDP1), driving assists, camera view (two external, hood, bumper), autosave
+and credits.
+
 **Possible defect.** While the introduction shows subtitles, a faint grey
 strip is visible below the letterboxed picture. Not compared with the original.
 
