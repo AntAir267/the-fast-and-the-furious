@@ -42,6 +42,9 @@ take 1.5 GB there and change nothing in the system.
   resolution, keys, quit.
 - `--controls racing-triggers` puts accelerator and brake on the triggers and
   leaves the buttons free.
+- From 0.1.3 on, a controller that is not known by its model joins when you
+  press a button on it. If its buttons are in the wrong places, F1, Change keys
+  swaps them. If a pad has an X-input mode, that one is always known.
 - `--help` lists every option.
 
 Memory card, keys, quick saves and logs are kept in the data folder:

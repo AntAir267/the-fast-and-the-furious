@@ -1,0 +1,10 @@
+**Draft. Version 0.1.3 is not released.** The newest release is [0.1.2](https://github.com/PipeKnight/the-fast-and-the-furious/releases/tag/v0.1.2).
+
+### Changes since 0.1.2
+
+- **Controllers that are not known by their model** join when you press a button on them. Before, they did nothing. If the buttons are in the wrong places, F1, Change keys swaps them.
+- **Folder names on Linux:** the setup also works when the path of the data folder contains an apostrophe, round brackets or `&`.
+- **Saving:** the memory card is now copied in small steps before it is written in the background, so that a save holds up the game less.
+- **RecompLauncher** is told that the game starts directly, without a window of the port in between.
+
+**Coming from an earlier version:** the setup runs once more, which takes as long as the first time. Memory card, keys, settings and quick saves stay.

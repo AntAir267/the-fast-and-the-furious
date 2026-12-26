@@ -112,6 +112,25 @@ folder. Tried here with the real disc:
 A real SteamOS, its newer Python and AMD cards have not been tried, and the
 download itself was only tried in the Initial D port.
 
+**Version 0.1.3-dev** (not released, 26 December), Linux, the AppImage of the
+sources:
+
+- *Any folder name* (`any-folder.patch`): the whole setup in a folder named
+  `it's (me) & co`, 21 minutes on four shared cores, 103 vector programs and
+  the graphics card ready. The launcher profile passes there with every
+  setting.
+- *Controllers without a known layout* (`pad-layout.patch`): a virtual pad of
+  this kind joined at its first button press in a window, the picture said
+  which player it is, and it drove the car from standstill to 80 mph. The pad
+  tests pass in all three layouts. No real controller has been tried.
+- *Memory card copied in small steps* (`ps2-native-recomp-z-card-write.patch`,
+  from the WRC: Rally Evolved port): its test of interrupted and blocked
+  writes passes. Whether a save holds up the game less was not measured here.
+- *Against 0.1.2,* the same presses from power-on with an empty card, software
+  renderer: 49 pictures over 4,900 frames, 76 s of sound and the card with the
+  new profile are identical. A time limit ended both runs before the race.
+- *Direct start:* see [LAUNCHER.md](LAUNCHER.md).
+
 **Packages.** [Run 51638108911](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/51638108911)
 (24 December, `15ca9c9`) built the Windows, Linux and macOS packages, started
 their entry points, built and ran the packaged runtime with a made-up program

@@ -106,3 +106,5 @@ setup-pixels.patch
 draw-shortcuts.patch
 strip-blocks.patch
 host-uploads.patch
+any-folder.patch
+pad-layout.patch

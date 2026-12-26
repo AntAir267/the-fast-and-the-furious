@@ -16,7 +16,8 @@
   },
   "start": {
     "program": ["FastFurious-Windows-x64.exe", "FastFurious-Linux-x64.AppImage", "AppRun", "FastFurious.app"],
-    "args": ["--direct", "--disc", "{input:game}", "--data-dir", "{data}", "--setup-dir", "{data}/cache/setup"]
+    "args": ["--direct", "--disc", "{input:game}", "--data-dir", "{data}", "--setup-dir", "{data}/cache/setup"],
+    "opens": "game"
   },
   "settings": [
     {
