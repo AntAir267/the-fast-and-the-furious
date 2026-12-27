@@ -112,3 +112,4 @@ pad-ports.patch
 pad-list.patch
 no-software-card.patch
 slow-seconds.patch
+start-hint.patch
