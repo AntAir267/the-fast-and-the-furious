@@ -112,8 +112,8 @@ folder. Tried here with the real disc:
 A real SteamOS, its newer Python and AMD cards have not been tried, and the
 download itself was only tried in the Initial D port.
 
-**Version 1.0.0** (its state in development, 26 and 27 December), Linux, the
-AppImage of the sources:
+**Work on version 1.0.0** (26 and 27 December), Linux, the AppImage of the
+sources:
 
 - *Any folder name* (`any-folder.patch`): the whole setup in a folder named
   `it's (me) & co`, 21 minutes on four shared cores, 103 vector programs and
@@ -381,6 +381,32 @@ not started. The package build now tests the EXE with a made-up disc whose
 directory has the same shape as the real one.
 
 **Launcher profile.** See [LAUNCHER.md](LAUNCHER.md).
+
+**Release 1.0.0** (`cfc112a`, 27 December,
+[run 52159634289](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/52159634289)).
+The finished packages were tested with the real disc before they were
+published; the published files have the same checksums:
+
+- *Contents:* six checksums right; AppImage and tarball equal to the commit,
+  the runtime sources too, apart from line ends in one notice; the EXE in the
+  Easy Setup ZIP is the portable one.
+- *AppImage over a folder of 0.1.2* with a card, a changed key and a quick
+  save: the old build was replaced in 21 minutes on shared cores, 103 vector
+  programs and the graphics card ready. Card, keys and quick save stayed the
+  same byte for byte. An untouched key file of 0.1.2 got the driving keys.
+- *Fresh setup as the launcher calls it,* in a folder named
+  `it's (me) & co`: 24 minutes, then a start with every launcher setting.
+- *In a window on the graphics card,* pictures looked at: in the updated
+  folder the quick save loads with F8, race, nitrous and pause menu work with
+  the player's own keys, and the saved profile leads to the main menu. In the
+  fresh folder the note "F1: menu and quit", driving, nitrous, looking back,
+  braking and pause with the new keys, and the quick menu.
+- *The Windows EXE under Wine* recognises the disc, begins the setup and
+  refuses two other games and a file of zeros. Wine cannot run the setup
+  itself.
+
+Not part of it: the setup on a real Windows PC, a Mac beyond the checks on
+GitHub, AMD and Intel graphics cards, sound by ear and a real controller.
 
 **Release 0.1.2** (`bef8f68`, 26 December,
 [run 51951589802](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/51951589802)).
