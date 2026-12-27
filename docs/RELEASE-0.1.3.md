@@ -3,6 +3,7 @@
 ### Changes since 0.1.2
 
 - **Controllers that are not known by their model** join when you press a button on them. Before, they did nothing. If the buttons are in the wrong places, F1, Change keys swaps them.
+- **A controller that comes back,** after an empty battery or a loose cable, belongs to the same player as before. If player 1's controller is lost, the game pauses by itself; when it is back, press ✕ to go on. F1, Change keys, Gamepad buttons, Controllers lets two players swap.
 - **Folder names on Linux:** the setup also works when the path of the data folder contains an apostrophe, round brackets or `&`.
 - **Saving:** the memory card is now copied in small steps before it is written in the background, so that a save holds up the game less.
 - **RecompLauncher** starts the game directly, without a window of the port in between. On Windows, no empty console window stays beside the game any more; it can still flash for a moment.

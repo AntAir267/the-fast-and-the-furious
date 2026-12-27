@@ -123,6 +123,14 @@ sources:
   this kind joined at its first button press in a window, the picture said
   which player it is, and it drove the car from standstill to 80 mph. The pad
   tests pass in all three layouts. No real controller has been tried.
+- *Controllers that come back* (`pad-ports.patch`, from the Rumble Racing port):
+  a controller gets its old port back. A lost controller 1 leaves port 1 empty
+  for 30 of the game's frames, then the keyboard has it. In a race with a
+  virtual controller, the game stopped by itself with "Please insert controller
+  into controller port 1", then asked for the cross button; after that the race
+  went on, its clock had not run, and the car accelerated again. The pad tests
+  have 180, 182 and 22 checks in the three layouts, none fails. No real
+  controller has been tried.
 - *Memory card copied in small steps* (`ps2-native-recomp-z-card-write.patch`,
   from the WRC: Rally Evolved port): its test of interrupted and blocked
   writes passes. Whether a save holds up the game less was not measured here.
