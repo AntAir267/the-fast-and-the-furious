@@ -11,6 +11,7 @@ import sys
 import tempfile
 import time
 import unittest
+import unittest.mock
 import zipfile
 import zlib
 
@@ -143,6 +144,20 @@ class Package(unittest.TestCase):
                 with contextlib.redirect_stdout(io.StringIO()) as out:
                     desktop.warm_card(Path(temp), command, "clang++")
                 self.assertIn("was not prepared", out.getvalue())
+
+    def test_vector_programs_that_cannot_be_prepared_do_not_stop_the_setup(self):
+        # A stand-in for the runner: it fails in every long run and passes the short one, or fails there too.
+        for short, passes in (("print('[ee] stopped after 1 frames, 1 cycles: frame limit reached')", True), ("raise SystemExit(1)", False)):
+            with tempfile.TemporaryDirectory() as temp, contextlib.redirect_stdout(io.StringIO()) as said, unittest.mock.patch.object(desktop, "routine_images", lambda program: ()):
+                program = Path(temp) / "program"
+                program.write_bytes(b"")
+                command = [sys.executable, "-c", f"import sys\nif sys.argv[sys.argv.index('--frames') + 1] == '1': {short}\nelse: raise SystemExit(1)"]
+                if passes:
+                    desktop.warm_or_say(Path(temp), command, "clang++", program)
+                    self.assertIn("were not all prepared", said.getvalue())
+                else:
+                    with self.assertRaises(subprocess.CalledProcessError):
+                        desktop.warm_or_say(Path(temp), command, "clang++", program)
 
     def test_no_part_of_the_setup_outlives_it(self):
         part = "import subprocess,sys,time;subprocess.Popen([sys.executable,'-c','import time;time.sleep(60)']);print('up',flush=True);time.sleep(60)"
