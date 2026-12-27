@@ -139,6 +139,20 @@ sources:
   went on, its clock had not run, and the car accelerated again. The pad tests
   have 180, 182 and 22 checks in the three layouts, none fails. No real
   controller has been tried.
+- *No usable graphics card* (`no-software-card.patch`, from the Enthusia port).
+  There a player's game crashed at the start on a computer with neither
+  Direct3D 12 nor Vulkan, in Microsoft's Basic Render Driver, a card that a
+  program only plays. The crash was not reproduced. Such a card is now passed
+  over, the software renderer draws, and a note over the picture says so.
+  Seen on Linux with the real game: without a driver, with a software driver
+  (lavapipe) and with that one asked for by name, the processor draws and the
+  start ends as it should. Without a driver, the note was seen in a window and
+  was gone after 12 seconds. A real NVIDIA card is used as before.
+  The note's end and a shorter hunk come from the Wangan Midnight and Racing
+  Battle ports.
+  The check of the packages starts the runner this way too. On a Mac, the step
+  of the setup that prepares the card could not work without a screen; it now
+  does without a Metal window (not tried on a Mac here).
 - *Memory card copied in small steps* (`ps2-native-recomp-z-card-write.patch`,
   from the WRC: Rally Evolved port): its test of interrupted and blocked
   writes passes. Whether a save holds up the game less was not measured here.

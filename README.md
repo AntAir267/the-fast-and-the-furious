@@ -20,6 +20,11 @@ both programs; the original disc itself has not been tried.
 The current version is [0.1.2](https://github.com/PipeKnight/the-fast-and-the-furious/releases/tag/v0.1.2). Its setup also works on Linux
 systems without build tools and is meant for SteamOS too, which I could not try; [what is new](docs/RELEASE-0.1.2.md).
 
+The game needs a graphics card with Direct3D 12 or Vulkan, on a Mac with Metal.
+On Windows, Intel graphics of the 4th Core generation (2013, such as HD
+Graphics 4400) and older have neither. From 0.1.3 on, the processor draws the
+picture there, which is too slow to play.
+
 | System | File | Needed first |
 | --- | --- | --- |
 | Windows x64 | `FastFurious-Windows-x64.exe`, or the Easy Setup ZIP for RecompLauncher | nothing; the first start downloads the build tools, about 260 MB |
