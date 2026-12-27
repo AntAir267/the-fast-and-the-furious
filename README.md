@@ -42,8 +42,9 @@ take 1.5 GB there and change nothing in the system.
   resolution, keys, quit.
 - `--controls racing-triggers` puts accelerator and brake on the triggers and
   leaves the buttons free.
-- From 0.1.3 on, a controller that is not known by its model joins when you
-  press a button on it. If its buttons are in the wrong places, F1, Change keys
+- Controllers are known by their model, from 0.1.3 on many more of them through
+  the community's list. One that is not known joins when you press a button on
+  it. If its buttons are in the wrong places, F1, Change keys
   swaps them. If a pad has an X-input mode, that one is always known.
 - `--help` lists every option.
 
@@ -105,6 +106,10 @@ captures stay in `local/` and out of Git.
   [micromamba](https://github.com/mamba-org/mamba). They are downloaded to the
   player's computer and are not part of this project's files; each package
   keeps its own licence.
+- The button layouts of controllers that SDL does not know come from the
+  community's [SDL_GameControllerDB](https://github.com/mdqinc/SDL_GameControllerDB)
+  at commit `70f82c2cf9390c3f0add552eb36b60d360c4f91d`, unchanged, under the
+  [zlib licence](third_party/gamecontrollerdb/LICENSE).
 - Achievements use [rcheevos](https://github.com/RetroAchievements/rcheevos)
   (MIT), which comes with the runtime.
 

@@ -123,6 +123,14 @@ sources:
   this kind joined at its first button press in a window, the picture said
   which player it is, and it drove the car from standstill to 80 mph. The pad
   tests pass in all three layouts. No real controller has been tried.
+- *The community's list of layouts* (`pad-list.patch`, from the Initial D port,
+  corrected in the Bomberman Kart port):
+  SDL_GameControllerDB is part of the packages, unchanged, and is asked only
+  about a controller that SDL does not know. All 71 Windows entries of 8BitDo
+  pads pass on virtual pads, and a second pad of the same model joins too (154
+  checks). In a race, a virtual pad drove the
+  car with a layout that only a changed list gave; without the list the same
+  button did not accelerate. No real controller has been tried.
 - *Controllers that come back* (`pad-ports.patch`, from the Rumble Racing port):
   a controller gets its old port back. A lost controller 1 leaves port 1 empty
   for 30 of the game's frames, then the keyboard has it. In a race with a
