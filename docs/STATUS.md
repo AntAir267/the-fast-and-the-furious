@@ -126,9 +126,12 @@ sources:
 - *Memory card copied in small steps* (`ps2-native-recomp-z-card-write.patch`,
   from the WRC: Rally Evolved port): its test of interrupted and blocked
   writes passes. Whether a save holds up the game less was not measured here.
-- *Against 0.1.2,* the same presses from power-on with an empty card, software
-  renderer: 49 pictures over 4,900 frames, 76 s of sound and the card with the
-  new profile are identical. A time limit ended both runs before the race.
+- *Against 0.1.2,* the same presses from power-on with an empty card, on an
+  NVIDIA card and with `pad-ports.patch` already in: the first Career race is
+  won (rank 1, 00:30:80, $6,000) and its result saved. All 262 pictures over
+  10,480 frames, 169 s of sound and the memory card are identical. With the
+  software renderer the same holds for 49 pictures up to frame 4,900, before
+  the race.
 - *Direct start:* see [LAUNCHER.md](LAUNCHER.md). RecompLauncher does not hide
   the console of a game it starts, and the EXE is a console program. With
   `--direct` and a console that nobody else uses, the EXE now lets go of it and
