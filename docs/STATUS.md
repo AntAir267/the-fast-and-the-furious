@@ -112,8 +112,8 @@ folder. Tried here with the real disc:
 A real SteamOS, its newer Python and AMD cards have not been tried, and the
 download itself was only tried in the Initial D port.
 
-**Version 0.1.3-dev** (not released, 26 December), Linux, the AppImage of the
-sources:
+**Version 1.0.0** (its state in development, 26 and 27 December), Linux, the
+AppImage of the sources:
 
 - *Any folder name* (`any-folder.patch`): the whole setup in a folder named
   `it's (me) & co`, 21 minutes on four shared cores, 103 vector programs and
@@ -159,9 +159,30 @@ sources:
 - *Against 0.1.2,* the same presses from power-on with an empty card, on an
   NVIDIA card and with `pad-ports.patch` already in: the first Career race is
   won (rank 1, 00:30:80, $6,000) and its result saved. All 262 pictures over
-  10,480 frames, 169 s of sound and the memory card are identical. With the
+  10,480 frames, 169 s of sound and the memory card are identical. Repeated on
+  27 December with every change of 1.0.0: again the same 262 pictures and the
+  same card; the sound was not compared again. With the
   software renderer the same holds for 49 pictures up to frame 4,900, before
   the race.
+- *Driving keys* (`driving-keys.patch`, from the WRC: Rally Evolved and WRC 3
+  ports). The game's own controller page, types 1 and 2, takes the gas and the
+  brake from the right stick too and steers with the D-pad, so one key can
+  drive and move through the menus. Real key presses in the game's window on a
+  virtual screen, in the first race: W and Up accelerate, S and Down brake, A
+  and D steer, Space slows the car, left Shift fires the nitrous, C looks
+  back, Esc pauses and goes on, Enter goes on. In the menus one press moves
+  one step, Enter opens Options and Esc leaves them. The effect of the gear,
+  clutch, flash and map keys was not seen. A key file of 0.1.2 with its default
+  keys was changed to the new ones, one with a single changed key stayed as it
+  was. The pad tests now have 199, 201 and 22 checks, none fails.
+- *Note at the start* (`start-hint.patch`, from the WRC: Rally Evolved and
+  Racing Battle ports): "F1: menu and quit" stands above the game's logo for
+  some seconds and goes.
+- *Slow seconds in the log* (`slow-seconds.patch`, from the Kaido Battle 2
+  port): the lines were written in these runs on a busy computer.
+- *Setup without all vector programs:* `warm_or_say()` in `tools/desktop.py`
+  goes on when the game itself starts. Tested with a stand-in for the game, not
+  with a computer that is really too slow.
 - *Direct start:* see [LAUNCHER.md](LAUNCHER.md). RecompLauncher does not hide
   the console of a game it starts, and the EXE is a console program. With
   `--direct` and a console that nobody else uses, the EXE now lets go of it and

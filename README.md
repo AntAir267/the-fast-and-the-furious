@@ -17,12 +17,12 @@ both programs; the original disc itself has not been tried.
 
 ## Download
 
-The current version is [0.1.2](https://github.com/PipeKnight/the-fast-and-the-furious/releases/tag/v0.1.2). Its setup also works on Linux
-systems without build tools and is meant for SteamOS too, which I could not try; [what is new](docs/RELEASE-0.1.2.md).
+Get the newest version from the [releases page](https://github.com/PipeKnight/the-fast-and-the-furious/releases). [What is new in 1.0.0](docs/RELEASE-1.0.0.md).
+The setup also works on Linux systems without build tools and is meant for SteamOS too, which I could not try.
 
 The game needs a graphics card with Direct3D 12 or Vulkan, on a Mac with Metal.
 On Windows, Intel graphics of the 4th Core generation (2013, such as HD
-Graphics 4400) and older have neither. From 0.1.3 on, the processor draws the
+Graphics 4400) and older have neither. From 1.0.0 on, the processor draws the
 picture there, which is too slow to play.
 
 | System | File | Needed first |
@@ -43,11 +43,14 @@ A Linux system without Clang, CMake, Ninja and the SDL2 development files,
 such as SteamOS, downloads 320 MB of build tools into the data folder. They
 take 1.5 GB there and change nothing in the system.
 
+- **Keyboard:** W A S D or the arrow keys drive and move through the menus, Space
+  is the handbrake, left Shift or N nitrous, E and Q change gears, C looks back,
+  Enter chooses, Esc pauses and goes back.
 - **F1**, or Select and Start together, opens the menu: quick saves, picture,
   resolution, keys, quit.
 - `--controls racing-triggers` puts accelerator and brake on the triggers and
   leaves the buttons free.
-- Controllers are known by their model, from 0.1.3 on many more of them through
+- Controllers are known by their model, from 1.0.0 on many more of them through
   the community's list. One that is not known joins when you press a button on
   it. If its buttons are in the wrong places, F1, Change keys
   swaps them. If a pad has an X-input mode, that one is always known.
