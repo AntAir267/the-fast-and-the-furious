@@ -164,6 +164,25 @@ class Package(unittest.TestCase):
                     with self.assertRaises(subprocess.CalledProcessError):
                         desktop.warm_or_say(Path(temp), command, "clang++", program)
 
+    def test_the_setup_counts_the_vector_programs_that_were_made(self):
+        # The runner names the places it was asked for and, in brackets, the programs made: the generator leaves some places to the interpreter.
+        runner = ("import sys; n = sys.argv[sys.argv.index('--frames') + 1]; "
+                  "print('[vu-live +0.0s] loaded %d compiled vector programs from 2 files in vu' if n == '1' else "
+                  "'[vu-live +9.1s] 24 new vector programs compiled in 9.0 s (22 with jump targets; generate 0.4, compile 8.1, link 0.5), switched in\\n"
+                  "[vu-live +12.1s] 2 new vector programs compiled in 3.0 s (2 with jump targets; generate 0.1, compile 2.4, link 0.5), switched in'); "
+                  "print(f'[ee] stopped after {n} frames, 1 cycles: frame limit reached')")
+        for loaded, right in ((24, True), (26, False), (22, False)):
+            with self.subTest(loaded), tempfile.TemporaryDirectory() as temp, contextlib.redirect_stdout(io.StringIO()) as said, unittest.mock.patch.object(desktop, "routine_images", lambda program: ()):
+                program = Path(temp) / "program"
+                program.write_bytes(b"")
+                command = [sys.executable, "-c", runner % loaded]
+                if right:
+                    desktop.warm(Path(temp), command, "clang++", program)
+                    self.assertIn("24 vector programs ready; 2 places left out", said.getvalue())
+                else:
+                    with self.assertRaisesRegex(RuntimeError, f"24 vector programs were compiled, but the next start loaded {loaded}"):
+                        desktop.warm(Path(temp), command, "clang++", program)
+
     def test_no_part_of_the_setup_outlives_it(self):
         part = "import subprocess,sys,time;subprocess.Popen([sys.executable,'-c','import time;time.sleep(60)']);print('up',flush=True);time.sleep(60)"
         setup = f"import sys;sys.path.insert(0,{str(ROOT / 'tools')!r});import together;together.run([sys.executable,'-c',{part!r}])"

@@ -422,6 +422,15 @@ released:
   a window that shows Direct3D 12 itself crashes inside Wine's own files, with
   these shaders kept or not.
 
+- *Whole first Career race* from power-on to the saved result, on the graphics
+  card at 1x: all 262 pictures (every 40th) and the memory card are the same as
+  before the two changes. The sound was not compared.
+- *Count of the vector programs* in the setup: it added up the places it had
+  asked for instead of the programs made, so one place that cannot be compiled
+  would have told the player that something is missing. In the setups looked at
+  both numbers were the same. Corrected as in the Battle Gear 3 port, with its
+  test; the old code fails that test.
+
 Not tested: showing the picture through Direct3D 12 with these two changes, FXC,
 Metal, a real Windows PC or Mac.
 
