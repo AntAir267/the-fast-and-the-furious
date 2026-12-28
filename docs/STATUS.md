@@ -414,8 +414,16 @@ released:
   (19 checks) and under Wine with DXC (30 checks). The old compiler FXC, used
   only when the two DXC files are missing, gains nothing.
 
-Not tested yet: the finished `ps2run.exe` on Direct3D 12 with these two changes.
-Not measured: Metal, a real Windows PC or Mac.
+- *The finished `ps2run.exe` on Direct3D 12,* the same way under Wine: the
+  setup's step kept 40 shaders for the four resolutions. The next start read its
+  10 from the disk and compiled none, 1.9 seconds instead of 11.1 on a busy
+  server. The other three resolutions then followed in the background, also
+  without a new shader. The picture went through SDL and nobody looked at it:
+  a window that shows Direct3D 12 itself crashes inside Wine's own files, with
+  these shaders kept or not.
+
+Not tested: showing the picture through Direct3D 12 with these two changes, FXC,
+Metal, a real Windows PC or Mac.
 
 **Release 1.0.0** (`cfc112a`, 27 December,
 [run 52159634289](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/52159634289)).
