@@ -145,6 +145,11 @@ class Package(unittest.TestCase):
                     desktop.warm_card(Path(temp), command, "clang++")
                 self.assertIn("was not prepared", out.getvalue())
 
+    def test_the_setup_prepares_every_resolution(self):
+        with tempfile.TemporaryDirectory() as temp, contextlib.redirect_stdout(io.StringIO()):
+            desktop.warm_card(Path(temp), [sys.executable, "-c", "import os; print('resolutions', os.environ.get('PS2_PREWARM_STANDARD'))"], "clang++")
+            self.assertIn("resolutions 1", (Path(temp) / "warm-card.log").read_text())
+
     def test_vector_programs_that_cannot_be_prepared_do_not_stop_the_setup(self):
         # A stand-in for the runner: it fails in every long run and passes the short one, or fails there too.
         for short, passes in (("print('[ee] stopped after 1 frames, 1 cycles: frame limit reached')", True), ("raise SystemExit(1)", False)):

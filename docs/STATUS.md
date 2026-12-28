@@ -382,6 +382,30 @@ directory has the same shape as the real one.
 
 **Launcher profile.** See [LAUNCHER.md](LAUNCHER.md).
 
+**After 1.0.0** (28 December), Linux, NVIDIA card on a busy server, not
+released:
+
+- *First picture.* The start built the graphics programs of all four
+  resolutions before it showed anything. Now it builds the chosen one, and the
+  others in a thread while the game runs. With an empty driver cache the game
+  started after 4.0 to 4.9 seconds (8 starts) instead of 15.6 to 26.8 (6
+  starts); with a filled one both take about a second. The note "Preparing the
+  graphics card" came after 1.9 to 2.8 seconds; until then the window is black.
+- *Change of resolution* in the quick menu, from a paused race to 3x. Built
+  when it is asked for, the numbered pictures after the change (every 60th)
+  are the same as with everything built before the first picture. Built in the
+  background, the window was filmed instead: 65 of 82 different pictures were
+  also in the film of the old way, 44 of 75 when the change came while the
+  thread was busy, and none of a run that stayed at 1x. The menu moves, so two
+  films never catch all the same moments. With an empty driver cache and a
+  busy thread the change took 10 seconds and, under more load, longer; a note
+  stands over the picture meanwhile.
+- *In a race* the background work showed no clear effect: 3.2 % of the
+  pictures took longer than 33 ms with it and 2.0 % without, the longest 74
+  and 46 ms, on a server where other work went on.
+
+Not measured: Direct3D 12 and Metal, a real Windows PC or Mac.
+
 **Release 1.0.0** (`cfc112a`, 27 December,
 [run 52159634289](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/52159634289)).
 The finished packages were tested with the real disc before they were
