@@ -107,6 +107,9 @@ captures stay in `local/` and out of Git.
   exoteric33, Stilgear and AsuraSerph; each file names its commits.
   `programs-later.patch` follows exoteric33's way to keep the window answering
   while graphics programs are built (`3f20af64`, `38160817`, MIT).
+  `dxc-cache.patch` writes down a few interfaces from `dxcapi.h` of Microsoft's
+  [DirectXShaderCompiler](https://github.com/microsoft/DirectXShaderCompiler)
+  (University of Illinois Open Source License).
 - [AntAir267's paused port](https://github.com/AntAir267/fast-and-furious-ps2-recompiled)
   (The Unlicense): notes on the US disc. AntAir267 also found the table of the
   13 small vector routines that the game swaps in while it runs (issue 1 here),

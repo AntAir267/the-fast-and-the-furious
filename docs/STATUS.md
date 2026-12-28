@@ -404,7 +404,18 @@ released:
   pictures took longer than 33 ms with it and 2.0 % without, the longest 74
   and 46 ms, on a server where other work went on.
 
-Not measured: Direct3D 12 and Metal, a real Windows PC or Mac.
+- *Finished Direct3D 12 shaders kept on disk* (`dxc-cache.patch`, Windows).
+  The graphics library has Microsoft's compiler DXC make them again in every
+  process. Now they stay in the folder `shaders-dx12` beside `dxcompiler.dll`.
+  Tested under Wine with the real library, the real DXC and Direct3D 12 through
+  vkd3d-proton on a software card, in a small program: the first start compiled
+  one shader, the second read it from the disk and compiled none, and a damaged
+  file was thrown away and made again. A test without a card passes on Linux
+  (19 checks) and under Wine with DXC (30 checks). The old compiler FXC, used
+  only when the two DXC files are missing, gains nothing.
+
+Not tested yet: the finished `ps2run.exe` on Direct3D 12 with these two changes.
+Not measured: Metal, a real Windows PC or Mac.
 
 **Release 1.0.0** (`cfc112a`, 27 December,
 [run 52159634289](https://github.com/PipeKnight/the-fast-and-the-furious/actions/runs/52159634289)).

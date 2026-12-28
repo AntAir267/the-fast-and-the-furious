@@ -115,3 +115,4 @@ slow-seconds.patch
 start-hint.patch
 driving-keys.patch
 programs-later.patch
+dxc-cache.patch
